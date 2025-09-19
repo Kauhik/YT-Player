@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>M2W – Assistive Communication</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1 class="logo">M2W</h1>
+      <p class="subtitle">Assistive Communication</p>
+    </div>
+    <div class="status">
+      <span class="badge badge-dim">Disconnected</span>
+      <button id="connectBtn" class="btn btn-success">Connect</button>
+    </div>
+  </header>
+
+  <!-- MAIN MENU -->
+  <main id="homeView" class="container active-view" aria-labelledby="homeTitle">
+    <h2 id="homeTitle" class="sr-only">Main Menu</h2>
+    <section class="grid">
+      <button class="card" type="button" aria-label="Food"><div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M7 2v7a1 1 0 0 1-2 0V2H3v7a3 3 0 0 0 6 0V2H7zm9 0a1 1 0 0 0-1 1v6h-1V3a1 1 0 1 0-2 0v6h-1V3a1 1 0 1 0-2 0v7a3 3 0 0 0 3 3h1v9h2v-9h1a3 3 0 0 0 3-3V3a1 1 0 0 0-1-1z"/></svg>
+      </div><div class="card-label">Food</div></button>
+
+      <button class="card" type="button" aria-label="Help"><div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 .001 20.001A10 10 0 0 0 12 2zm0 17a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm1.2-5.8v.3h-2.3v-.6c0-1.3 1-1.9 1.8-2.3.7-.3 1.2-.7 1.2-1.4 0-.9-.8-1.6-1.9-1.6-1.1 0-1.8.6-2 1.6H7.8C8 6.4 9.55 5 12 5c2.1 0 3.9 1.3 3.9 3.3 0 1.6-1 2.4-1.9 2.9-.7.4-1.3.7-1.5 1z"/></svg>
+      </div><div class="card-label">Help</div></button>
+
+      <button class="card" type="button" aria-label="Outing"><div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zM8 12a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm8 2c-2.7 0-8 1.3-8 4v3h16v-3c0-2.7-5.3-4-8-4zM8 14c-2.5 0-6 1.2-6 3v2h4v-1.5c0-1 .4-1.9 1-2.7.3-.4.7-.6 1-.8z"/></svg>
+      </div><div class="card-label">Outing</div></button>
+
+      <button class="card" type="button" aria-label="Television"><div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6l2 2h-2l-2-2-2 2H9l2-2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 2v8h18V8z"/></svg>
+      </div><div class="card-label">Television</div></button>
+
+      <button class="card" type="button" aria-label="Washroom"><div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M2 12l20-9-5 18-5-6-6-3zM13 13l3 3 3-10-12 5 4 2 2 0z"/></svg>
+      </div><div class="card-label">Washroom</div></button>
+
+      <button class="card" type="button" aria-label="Water"><div class="card-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2s6 7 6 11a6 6 0 0 1-12 0C6 9 12 2 12 2z"/></svg>
+      </div><div class="card-label">Water</div></button>
+
+      <button class="card emphasis" type="button" id="openYouTube" aria-label="YouTube">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24"><path d="M10 8l6 4-6 4V8z"/><rect x="2" y="5" width="20" height="14" rx="4" ry="4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <div class="card-label">YouTube</div>
+      </button>
+    </section>
+
+    <section class="how">
+      <h3>How It Works</h3>
+      <div class="steps">
+        <div class="step"><span class="step-num">01</span><span class="step-title">Connect</span><span class="step-desc">Connect to your device.</span></div>
+        <div class="step"><span class="step-num">02</span><span class="step-title">Activate Menu</span><span class="step-desc">Use your preferred gesture.</span></div>
+        <div class="step"><span class="step-num">03</span><span class="step-title">Switch Option</span><span class="step-desc">Navigate between tiles.</span></div>
+        <div class="step"><span class="step-num">04</span><span class="step-title">Select</span><span class="step-desc">Confirm the choice.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- YOUTUBE VIEW -->
+  <main id="youtubeView" class="container" aria-labelledby="ytTitle" hidden>
+    <div class="yt-header">
+      <button id="backBtn" class="btn btn-ghost btn-back" type="button" aria-label="Back to menu">Back</button>
+      <h2 id="ytTitle">YouTube</h2>
+    </div>
+
+    <p class="yt-subtitle">Showing first 5 results for <strong>“old people relaxation videos”</strong></p>
+
+    <section id="videoList" class="video-grid" aria-live="polite" aria-busy="true"></section>
+  </main>
+
+  <!-- VIDEO MODAL POPUP -->
+  <div id="videoModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="closePlayer" class="btn btn-danger btn-close-strong" type="button" aria-label="Close video">Close ✕</button>
+      <h3 id="modalTitle" class="modal-title"></h3>
+      <div class="modal-frame">
+        <iframe id="ytPlayer" title="YouTube video player"
+                width="100%" height="100%" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen src="">
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
